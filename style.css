@@ -20,3 +20,9 @@
 html.pf-background :is(#bg1,#bg2,#bg_custom),html.pf-background :is(#bg1,#bg2,#bg_custom)::before,html.pf-background :is(#bg1,#bg2,#bg_custom)::after,
 html.pf-resuming :is(#bg1,#bg2,#bg_custom),html.pf-resuming :is(#bg1,#bg2,#bg_custom)::before,html.pf-resuming :is(#bg1,#bg2,#bg_custom)::after { animation-play-state:paused !important; }
 html.pf-scrolling #chat .mes { backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
+
+#purrflow-panel .pf-sample-buttons { display:flex; gap:6px; flex-wrap:wrap; }
+#purrflow-panel .pf-sample-buttons .menu_button { flex:1 1 80px; width:auto; }
+#purrflow-panel [data-out="rank"],#purrflow-panel [data-out="sample-rank"] { overflow-wrap:anywhere; }
+.pf-hud { position:fixed; z-index:2147483000; bottom: max(78px, calc(env(safe-area-inset-bottom) + 60px)); left:50%; transform:translateX(-50%); max-width:90vw; width:max-content; padding:9px 12px; border:1px solid #999; border-radius:12px; background:#26242c; color:#fff; font:12px/1.4 system-ui,sans-serif; box-shadow:0 3px 10px #0003; }
+.pf-hud button { margin-left:8px; color:inherit; background:transparent; border:1px solid #aaa; border-radius:5px; padding:3px 6px; }
