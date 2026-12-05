@@ -1,0 +1,22 @@
+/* All panel styling is scoped. No universal selectors outside explicit background nodes. */
+#purrflow-panel { margin: 8px 0; border: 1px solid color-mix(in srgb, currentColor 18%, transparent); border-radius: 12px; overflow: hidden; color: inherit; }
+#purrflow-panel summary { cursor: pointer; padding: 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+#purrflow-panel summary::-webkit-details-marker { display: none; }
+#purrflow-panel summary::after { content: '›'; font-size: 1.3em; opacity: .65; }
+#purrflow-panel[open] summary::after { transform: rotate(90deg); }
+#purrflow-panel .pf-body { padding: 0 12px 12px; display: flex; flex-direction: column; gap: 8px; }
+#purrflow-panel .pf-head { display:flex; justify-content:space-between; align-items:center; padding:10px; border-radius:9px; background:color-mix(in srgb,currentColor 7%,transparent); }
+#purrflow-panel small { display:block; font-size:.78em; opacity:.75; line-height:1.45; }
+#purrflow-panel .pf-option { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:8px 0; border-bottom:1px solid color-mix(in srgb,currentColor 12%,transparent); }
+#purrflow-panel .pf-option input { flex:none; margin:0; }
+#purrflow-panel .pf-option select { width:auto; max-width:52%; }
+#purrflow-panel .pf-lab { padding-top:10px; display:flex; flex-direction:column; gap:8px; }
+#purrflow-panel .pf-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+#purrflow-panel .pf-grid div { text-align:center; border:1px solid color-mix(in srgb,currentColor 14%,transparent); padding:8px 3px; border-radius:8px; }
+#purrflow-panel .pf-grid strong { display:block; font-variant-numeric:tabular-nums; font-size:1.15em; }
+#purrflow-panel dl { display:grid; grid-template-columns:1fr auto; gap:5px 8px; margin:4px 0; font-size:.9em; }
+#purrflow-panel dd { margin:0; text-align:right; font-variant-numeric:tabular-nums; }
+#purrflow-panel .menu_button { width:100%; }
+html.pf-background :is(#bg1,#bg2,#bg_custom),html.pf-background :is(#bg1,#bg2,#bg_custom)::before,html.pf-background :is(#bg1,#bg2,#bg_custom)::after,
+html.pf-resuming :is(#bg1,#bg2,#bg_custom),html.pf-resuming :is(#bg1,#bg2,#bg_custom)::before,html.pf-resuming :is(#bg1,#bg2,#bg_custom)::after { animation-play-state:paused !important; }
+html.pf-scrolling #chat .mes { backdrop-filter:none !important; -webkit-backdrop-filter:none !important; }
